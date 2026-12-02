@@ -16,3 +16,12 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Scala / sbt / JVM build outputs
+target/
+project/target/
+.bsp/
+.scala-build/
+out/
+*.class
+*.log

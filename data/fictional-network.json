@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "title": "澜江省频率指配校核演示数据（全部为虚构数据，不对应任何真实台站/频率协调）",
+    "version": "1.0.0",
+    "unit": "Hz",
+    "demoRegion": "澜江省（虚构行政区划）",
+    "neighborCountries": ["北原国（虚构）", "西林国（虚构）"]
+  },
+  "ruleConfig": {
+    "imRadiusKm": 3.0,
+    "imToleranceHz": 6250,
+    "borderBufferKm": 15.0,
+    "coLocatedKm": 0.5,
+    "sameChannelBaseKm": 28.0,
+    "adjacentBaseKm": 14.0,
+    "nextAdjacentBaseKm": 6.0,
+    "powerCoeff": 5.0,
+    "refErpW": 25.0,
+    "heightCoeffInterferer": 1.1,
+    "heightCoeffVictim": 0.5,
+    "refHeightM": 30.0,
+    "borderMatchToleranceHz": 6250
+  },
+  "bands": [
+    {
+      "id": "VHF-150-DUP",
+      "name": "澜江陆上移动 VHF 双工段（虚构）",
+      "service": "对讲机基站 / 专网中转",
+      "txStartHz": 150000000,
+      "txEndHz": 153987500,
+      "rxStartHz": 155000000,
+      "rxEndHz": 158987500,
+      "spacingHz": 12500,
+      "duplexShiftHz": 5000000,
+      "duplexToleranceHz": 1000,
+      "maxChannelWidthHz": 25000,
+      "note": "发射段 150.0000–153.9875 MHz 共 320 个 12.5kHz 信道；收信段 = 发射 + 5.000 MHz。"
+    },
+    {
+      "id": "UHF-410-DUP",
+      "name": "澜江专网 UHF 双工段（虚构）",
+      "service": "基站 / 对讲机",
+      "txStartHz": 410000000,
+      "txEndHz": 414987500,
+      "rxStartHz": 420000000,
+      "rxEndHz": 424987500,
+      "spacingHz": 12500,
+      "duplexShiftHz": 10000000,
+      "duplexToleranceHz": 1000,
+      "maxChannelWidthHz": 25000,
+      "note": "发射段 410.0000–414.9875 MHz 共 400 个 12.5kHz 信道；收信段 = 发射 + 10.000 MHz。"
+    },
+    {
+      "id": "SX-156-SIMPLEX",
+      "name": "对讲机同频单工段 156MHz（虚构）",
+      "service": "对讲机 / 同频组网",
+      "txStartHz": 156000000,
+      "txEndHz": 156987500,
+      "rxStartHz": 156000000,
+      "rxEndHz": 156987500,
+      "spacingHz": 12500,
+      "duplexShiftHz": 0,
+      "duplexToleranceHz": 1000,
+      "maxChannelWidthHz": 12500,
+      "note": "单工：收发同频，156.0000–156.9875 MHz 共 80 个信道。"
+    }
+  ],
+  "sites": [
+    { "id": "S-LZ-01", "name": "岚洲市中心站（省无线电管理局监测楼）", "lat": 30.2500, "lon": 120.1500, "terrain": "urban" },
+    { "id": "S-LZ-02", "name": "岚洲西站（郊县基站）", "lat": 30.2100, "lon": 120.0200, "terrain": "suburban" },
+    { "id": "S-YL-01", "name": "云岭山站（高山站）", "lat": 29.8500, "lon": 119.6000, "terrain": "mountain" },
+    { "id": "S-HS-01", "name": "河沙镇站", "lat": 29.5500, "lon": 119.9000, "terrain": "rural" },
+    { "id": "S-WG-01", "name": "望关边境站", "lat": 28.9000, "lon": 118.3000, "terrain": "border-town" }
+  ],
+  "existingAssignments": [
+    {
+      "licenseId": "LJ-LIC-2024-0001", "siteId": "S-LZ-01", "stationName": "岚洲中心·VHF甲台",
+      "bandId": "VHF-150-DUP", "txHz": 150500000, "rxHz": 155500000, "channelWidthHz": 25000,
+      "rf": { "powerW": 50.0, "antennaHeightM": 45.0, "antennaGainDbi": 3.0 },
+      "note": "已核发频率许可"
+    },
+    {
+      "licenseId": "LJ-LIC-2024-0002", "siteId": "S-LZ-01", "stationName": "岚洲中心·VHF乙台",
+      "bandId": "VHF-150-DUP", "txHz": 151100000, "rxHz": 156100000, "channelWidthHz": 25000,
+      "rf": { "powerW": 50.0, "antennaHeightM": 45.0, "antennaGainDbi": 3.0 },
+      "note": "已核发频率许可"
+    },
+    {
+      "licenseId": "LJ-LIC-2024-0003", "siteId": "S-LZ-01", "stationName": "岚洲中心·UHF甲台",
+      "bandId": "UHF-410-DUP", "txHz": 411000000, "rxHz": 421000000, "channelWidthHz": 25000,
+      "rf": { "powerW": 100.0, "antennaHeightM": 45.0, "antennaGainDbi": 5.0 },
+      "note": "已核发频率许可"
+    },
+    {
+      "licenseId": "LJ-LIC-2024-0004", "siteId": "S-LZ-01", "stationName": "岚洲中心·UHF乙台",
+      "bandId": "UHF-410-DUP", "txHz": 412000000, "rxHz": 422000000, "channelWidthHz": 25000,
+      "rf": { "powerW": 100.0, "antennaHeightM": 45.0, "antennaGainDbi": 5.0 },
+      "note": "已核发频率许可"
+    },
+    {
+      "licenseId": "LJ-WK-2023-0101", "siteId": "S-LZ-01", "stationName": "岚洲安保对讲A",
+      "bandId": "SX-156-SIMPLEX", "txHz": 156100000, "rxHz": 156100000, "channelWidthHz": 12500,
+      "rf": { "powerW": 25.0, "antennaHeightM": 40.0, "antennaGainDbi": 2.0 },
+      "note": "同址对讲机"
+    },
+    {
+      "licenseId": "LJ-WK-2023-0102", "siteId": "S-LZ-01", "stationName": "岚洲安保对讲B",
+      "bandId": "SX-156-SIMPLEX", "txHz": 156300000, "rxHz": 156300000, "channelWidthHz": 12500,
+      "rf": { "powerW": 25.0, "antennaHeightM": 40.0, "antennaGainDbi": 2.0 },
+      "note": "同址对讲机"
+    },
+    {
+      "licenseId": "LJ-WK-2023-0103", "siteId": "S-LZ-01", "stationName": "岚洲安保值守接收C",
+      "bandId": "SX-156-SIMPLEX", "txHz": 156500000, "rxHz": 156500000, "channelWidthHz": 12500,
+      "rf": { "powerW": 15.0, "antennaHeightM": 40.0, "antennaGainDbi": 2.0 },
+      "note": "值守接收频率；2×156.300−156.100=156.500 恰好落在该频点（既有互调隐患）"
+    },
+    {
+      "licenseId": "LJ-LIC-2025-0008", "siteId": "S-LZ-02", "stationName": "岚洲西·UHF台",
+      "bandId": "UHF-410-DUP", "txHz": 410100000, "rxHz": 420100000, "channelWidthHz": 12500,
+      "rf": { "powerW": 50.0, "antennaHeightM": 30.0, "antennaGainDbi": 3.0 },
+      "note": "西郊基站"
+    },
+    {
+      "licenseId": "LJ-WK-2024-0210", "siteId": "S-LZ-02", "stationName": "岚洲西·对讲D",
+      "bandId": "SX-156-SIMPLEX", "txHz": 156112500, "rxHz": 156112500, "channelWidthHz": 12500,
+      "rf": { "powerW": 25.0, "antennaHeightM": 25.0, "antennaGainDbi": 2.0 },
+      "note": "与市中心对讲A相差 1 个 12.5kHz 信道"
+    },
+    {
+      "licenseId": "LJ-BD-2021-0007", "siteId": "S-WG-01", "stationName": "望关边境·UHF台",
+      "bandId": "UHF-410-DUP", "txHz": 410500000, "rxHz": 420500000, "channelWidthHz": 25000,
+      "rf": { "powerW": 50.0, "antennaHeightM": 50.0, "antennaGainDbi": 4.0 },
+      "note": "边境站"
+    },
+    {
+      "licenseId": "LJ-WK-2022-0331", "siteId": "S-WG-01", "stationName": "望关边境·对讲E",
+      "bandId": "SX-156-SIMPLEX", "txHz": 156050000, "rxHz": 156050000, "channelWidthHz": 12500,
+      "rf": { "powerW": 25.0, "antennaHeightM": 30.0, "antennaGainDbi": 2.0 },
+      "note": "边境镇对讲机"
+    }
+  ],
+  "borderLines": [
+    {
+      "id": "BD-N-01",
+      "name": "澜江北境—北原国界线（虚构）",
+      "neighborCountry": "北原国",
+      "bufferKm": 15.0,
+      "points": [
+        { "lat": 29.7000, "lon": 117.9000 },
+        { "lat": 29.4500, "lon": 118.0500 },
+        { "lat": 29.1500, "lon": 118.1800 },
+        { "lat": 28.9500, "lon": 118.2600 },
+        { "lat": 28.6000, "lon": 118.1500 }
+      ],
+      "coordinated": [
+        { "bandId": "UHF-410-DUP", "txHz": 411600000, "rxHz": 421600000, "neighbor": "北原国", "reference": "BY-COORD-2023-017 / UHF ch128" },
+        { "bandId": "UHF-410-DUP", "txHz": 412400000, "rxHz": 422400000, "neighbor": "北原国", "reference": "BY-COORD-2023-017 / UHF ch192" },
+        { "bandId": "SX-156-SIMPLEX", "txHz": 156200000, "rxHz": 156200000, "neighbor": "北原国", "reference": "BY-COORD-2023-018 / SX ch16" },
+        { "bandId": "SX-156-SIMPLEX", "txHz": 156875000, "rxHz": 156875000, "neighbor": "北原国", "reference": "BY-COORD-2023-018 / SX ch70" },
+        { "bandId": "VHF-150-DUP", "txHz": 151250000, "rxHz": 156250000, "neighbor": "北原国", "reference": "BY-COORD-2022-009 / VHF ch100" }
+      ]
+    }
+  ]
+}
